@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYGO Hiring & Services</title>
+    <meta name="description" content="LYGO Hiring & Services – Your one-stop shop for meat, bakery, ice, mobile hire, and livestock services.">
+
+
+    <link rel="stylesheet" href="Style2.css">
+
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header>
+
+    <div class="header-top">
+        <img src="Images/logo.jpg" alt="LYGO Logo" class="logo">
+    </div>
+
+    <h1>LYGO Hiring & Services</h1>
+    <p>Your One-Stop Community Supplier</p>
+    
+    <div class="hero-buttons">
+     <a href="Documents/Profile.docx" 
+       class="btn-secondary" 
+       target="_blank">
+       Company Profile
+    </a>
+    <a href="#contact" class="btn-primary">Contact Us</a>
+   
+    </div>
+
+    </header>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            <b>LYGO Hiring & Services</b> is a multifaceted community-based business offering
+            daily essentials and practical services. We aim to provide convenience,
+            quality, and reliability by bringing multiple services under one roof.
+        </p>
+    </section>
+
+    <!-- SERVICES SECTION -->
+  <section id="services">
+    <h2><strong>Our Services</strong></h2>
+    <div class="services-slideshow">
+    <img src="Images/Bakery.jpg" class="slide active">
+    <img src="Images/Livestock.jpg" class="slide">
+    <img src="Images/Ice_Cubes.jpg" class="slide">
+    <img src="Images/Meat_Processing.jpg" class="slide">
+    <img src="Images/Freezer.jpg" class="slide">
+
+    </div class="service-wrapper">
+
+        <div class="service-card">
+            <h3>🥩 Meat Outlet</h3>
+            <p>Fresh meat sales and custom meat processing.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>🍞 Bakery</h3>
+            <p>Freshly baked bread and baked goods prepared daily.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>🧊 Ice Sales</h3>
+            <p>Ice cubes available for events, businesses, and everyday use.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>🚚 Mobile Hire Services</h3>
+            <p>Plant hire of mobile fridges, mobile toilets, and trailers.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>🐄 Livestock Sales</h3>
+            <p>Sale of live livestock to individuals and businesses.</p>
+        </div>
+
+
+</section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>📞💬 <strong><a href="tel:+27810275009">Lesego @ 081 027 5009</a></strong></p>
+        <p>📍 <strong> South Africa, Ikageng </strong></p>
+        <p>⏰ <strong>Monday – Sunday : 08h00 AM - 19h00 PM</strong></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 LYGO Hiring & Services. All rights reserved.</p>
+    </footer>
+
+
+
+    <script>
+    let slides = document.querySelectorAll(".services-slideshow .slide");
+    let index = 0;
+
+    setInterval(() => {
+        slides[index].classList.remove("active");
+        index = (index + 1) % slides.length;
+        slides[index].classList.add("active");
+    }, 4000);
+    </script>
+
+</body>
+</html>
